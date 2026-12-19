@@ -10,3 +10,10 @@ wheels/
 .venv
 .idea/
 *.i64
+
+# IDA database components
+*.id0
+*.id1
+*.id2
+*.nam
+*.til
